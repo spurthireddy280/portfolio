@@ -3,13 +3,13 @@
 Deployment-ready, zero-build single-page portfolio for **Challa Spurthi (Spurthi Reddy)**, designed for static hosting on GitHub Pages at **`spurthireddy280.github.io`**.
 
 ## Highlights
-- High-contrast dark bio-tech editorial theme with **Light / Dark mode toggle** (persisted in `localStorage`)
-- Centered transparent portrait cutout layered in front of floating showcase cards (inspired by editorial collage portfolios) with subtle desktop parallax
-- Arch-framed About section spotlighting academic and community background
-- Interactive project filter tabs (`All`, `AI & Agents`, `Full-Stack & Security`, `Hardware & ML`, `Automation`) supporting multi-category projects
-- Live HTML5 Canvas animations for **NeuroGrip** (dual FSR-402 / MPU6050 bio-signals) and **Cyclone X** (Doppler radar)
-- Expandable case study modal for every project with keyboard (`Escape`) accessibility
-- Achievements & leadership cards, categorized tech stack grid, and one-click email copy
+- Hybrid **vertical + horizontal scroll** architecture inspired by editorial 3D portfolios (`about.senbuzy.com`), with a subtle 3D-projected ambient constellation field that reacts to both scroll axes
+- Viewport hairline registration frame (`+` corner crosshairs), live chapter indicator (`00 / INTRO` → `05 / CONTACT`), and animated scroll cue
+- Sticky **Horizontal Exhibition** gallery for Selected Work — scroll vertically to glide horizontally (plus click-drag, trackpad horizontal swipe / `Shift+Wheel`, arrow buttons, keyboard arrows, filter tabs, and touch snap-carousel on mobile)
+- High-contrast bio-tech dark/light editorial theme toggle (persisted in `localStorage`)
+- Centered transparent portrait cutout in front of floating showcase cards + arch-framed About section
+- Glass-rail editorial timeline for Achievements & Leadership, opposing horizontal tech-stack marquee rails, and a slide-over case-study drawer
+- Live HTML5 Canvas visualizations for **NeuroGrip** (dual FSR-402 / MPU6050 bio-signals) and **Cyclone X** (Doppler radar)
 
 ## Files
 - `index.html` — Semantic page structure & SEO metadata
