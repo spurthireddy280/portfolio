@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Challa Spurthi — AI &amp; Hardware Builder | Cyber Security</title>
+  <meta
+    name="description"
+    content="Portfolio of Challa Spurthi (Spurthi Reddy) — 2nd-year B.Tech CSE (Cyber Security) student at NIAT x Mallareddy Vishwavidhyapeeth, AI & Hardware Builder, Hackathon Winner, and Podcast Host."
+  />
+  <meta property="og:title" content="Challa Spurthi — AI & Hardware Builder" />
+  <meta
+    property="og:description"
+    content="Building at the intersection of AI agents, full-stack security, embedded hardware, and community."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/spurthi-portrait.jpg" />
+  <meta name="theme-color" content="#080D18" />
+
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Apply saved theme before paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem('spurthi-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080D18'/%3E%3Ctext x='18' y='44' font-family='Georgia,serif' font-size='38' fill='%23F4F7FB'%3ES%3C/text%3E%3Ccircle cx='46' cy='40' r='5.5' fill='%2300F0FF'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Challa Spurthi home">
+        spurthi<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Wins</a></li>
+        <li><a href="#skills">Stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle light or dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#skills">Skills &amp; Stack</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================
+         HERO SECTION — Editorial Portrait + Floating Work Cards
+         ===================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <!-- Atmospheric Background Layers -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-cyan"></div>
+        <div class="hero-glow hero-glow-gold"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <!-- Floating Showcase Cards (behind portrait cutout, like editorial collage) -->
+      <div class="hero-collage" aria-hidden="true">
+        <!-- Far Left Card: NeuroGrip -->
+        <button
+          type="button"
+          class="float-card float-card-1"
+          data-open-project="neurogrip"
+          data-parallax="0.035"
+          tabindex="-1"
+        >
+          <div class="fc-top">
+            <span class="fc-dot fc-dot-cyan"></span>
+            <span class="fc-label">NeuroGrip • Bio-ML</span>
+          </div>
+          <div class="fc-neuro-body">
+            <div class="fc-mini-metrics">
+              <div><strong>75.6%</strong><span>ACC</span></div>
+              <div><strong>86.9%</strong><span>REC</span></div>
+              <div><strong>0.769</strong><span>AUC</span></div>
+            </div>
+            <svg class="fc-wave" viewBox="0 0 220 56" fill="none">
+              <path d="M0 32 C16 32, 22 10, 34 28 S54 48, 66 24 S86 8, 98 34 S118 46, 132 22 S154 6, 168 30 S192 44, 220 26" stroke="#00F0FF" stroke-width="2" stroke-linecap="round"/>
+              <path d="M0 32 C16 32, 22 10, 34 28 S54 48, 66 24 S86 8, 98 34 S118 46, 132 22 S154 6, 168 30 S192 44, 220 26 L220 56 L0 56 Z" fill="url(#fcWaveGrad)" opacity="0.28"/>
+              <defs>
+                <linearGradient id="fcWaveGrad" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00F0FF"/>
+                  <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </button>
+
+        <!-- Mid Left Card: Cyclone X -->
+        <button
+          type="button"
+          class="float-card float-card-2"
+          data-open-project="cyclone-x"
+          data-parallax="-0.025"
+          tabindex="-1"
+        >
+          <div class="fc-top">
+            <span class="fc-dot fc-dot-gold"></span>
+            <span class="fc-label">Cyclone X</span>
+          </div>
+          <div class="fc-radar">
+            <div class="fc-radar-ring r1"></div>
+            <div class="fc-radar-ring r2"></div>
+            <div class="fc-radar-sweep"></div>
+            <span class="fc-radar-core"></span>
+          </div>
+          <div class="fc-foot">8 LIVE HAZARD LAYERS</div>
+        </button>
+
+        <!-- Mid Right Card: Vaultoo -->
+        <button
+          type="button"
+          class="float-card float-card-3"
+          data-open-project="vaultoo"
+          data-parallax="0.03"
+          tabindex="-1"
+        >
+          <div class="fc-vault-badge">AES-256</div>
+          <div class="fc-vault-title">Vaultoo</div>
+          <div class="fc-vault-sub">Zero-Trust Access &amp; Sentinel Risk Engine</div>
+          <div class="fc-vault-status">
+            <span class="pulse-dot"></span> Session Verified
+          </div>
+        </button>
+
+        <!-- Far Right Card: Editorial Manifesto -->
+        <button
+          type="button"
+          class="float-card float-card-4"
+          data-open-project="o1ptimizer"
+          data-parallax="-0.032"
+          tabindex="-1"
+        >
+          <span class="fc-poster-eyebrow">O(1)PTIMIZER • AI</span>
+          <div class="fc-poster-text">
+            I BUILD<br />
+            <span>FAST</span><br />
+            SYSTEMS
+          </div>
+        </button>
+      </div>
+
+      <!-- Centered Subject Cutout -->
+      <div class="hero-portrait-wrap" aria-hidden="true">
+        <div class="portrait-rim-glow"></div>
+        <img
+          src="assets/spurthi-cutout.png"
+          alt="Portrait of Challa Spurthi"
+          class="hero-portrait"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+
+      <!-- Bottom Scrim for Guaranteed Legibility -->
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Foreground Editorial Content -->
+      <div class="hero-content container">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to Collaborations &amp; Campus Tech Leadership
+          </div>
+
+          <p class="hero-eyebrow">HI, I'M</p>
+          <h1 class="hero-title">Challa Spurthi</h1>
+          <p class="hero-tagline">
+            AI &amp; Hardware Builder <span class="sep">•</span> Cyber Security <span class="sep">•</span> Hackathon Winner <span class="sep">•</span> Podcast Host
+          </p>
+          <p class="hero-bio">
+            2nd-year B.Tech CSE (Cyber Security) student at NIAT &times; Mallareddy Vishwavidhyapeeth (<strong>9.56/10 CGPA</strong>) in Hyderabad, India. I ship fast at the intersection of AI agents, full-stack security, embedded hardware, and community building.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span class="btn-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </span>
+              View Projects
+            </a>
+            <a
+              href="https://github.com/spurthireddy280"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/spurthi-challa-91911436a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="mailto:spurthireddy280@gmail.com" class="btn btn-outline-accent">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-quote" aria-label="Builder note">
+          <p>
+            “I ship useful AI systems, zero-trust platforms, and sensor-rich hardware — built for real people, not demo reels.”
+          </p>
+          <span class="signature">Spurthi Reddy</span>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         STATS / HIGHLIGHT BAR
+         ===================================================== -->
+    <section class="stats-bar" aria-label="Key highlights">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="9.56" data-decimals="2">9.56</span><span class="stat-unit">/10</span>
+            </div>
+            <div class="stat-label">B.Tech CGPA</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="6" data-decimals="0">6</span><span class="stat-unit">+</span>
+            </div>
+            <div class="stat-label">End-to-End Shipped Projects</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-value">
+              <span data-count="4" data-decimals="0">4</span><span class="stat-unit">+</span>
+            </div>
+            <div class="stat-label">Hackathon Wins &amp; Finals</div>
+          </div>
+
+          <div class="stat-item stat-item-accent">
+            <div class="stat-value">
+              <span>75.6%</span><span class="stat-slash">/</span><span>86.9%</span>
+            </div>
+            <div class="stat-label">NeuroGrip ML Accuracy / Recall</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ABOUT SECTION — Editorial Arch Portrait & Statement
+         ===================================================== -->
+    <section class="about-section" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="arch-frame">
+              <div class="arch-backdrop" aria-hidden="true"></div>
+              <img
+                src="assets/spurthi-cutout.png"
+                alt="Challa Spurthi smiling in a black blazer"
+                class="arch-portrait"
+                loading="lazy"
+              />
+              <span class="arch-caption">CHALLA SPURTHI • BUILDER</span>
+            </div>
+            <div class="about-chip about-chip-top">
+              <span class="chip-dot chip-dot-cyan"></span>
+              Hyderabad, India
+            </div>
+            <div class="about-chip about-chip-bottom">
+              <span class="chip-dot chip-dot-gold"></span>
+              CSE • Cyber Security
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              ABOUT ME
+            </p>
+            <h2 class="about-headline" id="aboutHeading">
+              I'm Spurthi, a builder turning ideas into <em>resilient, human</em> products, from <em>silicon to security.</em>
+            </h2>
+            <p class="about-text">
+              Currently pursuing my 2nd year of B.Tech in Computer Science (Cyber Security) at <strong>NIAT &times; Mallareddy Vishwavidhyapeeth</strong> with a 9.56/10 CGPA. My work spans custom biomedical wearables and BLE apps, zero-trust credential orchestration, multi-agent AI workflows, and explainable disaster intelligence.
+            </p>
+            <p class="about-text">
+              Outside the code editor and soldering iron, I host technical podcasts featuring competitive programmers and help organize campus events that bring builders together.
+            </p>
+
+            <div class="about-meta-row">
+              <div class="meta-pill">
+                <span class="meta-k">Focus</span>
+                <span class="meta-v">AI Agents &bull; Security &bull; Embedded</span>
+              </div>
+              <div class="meta-pill">
+                <span class="meta-k">Community</span>
+                <span class="meta-v">Podcast Host &amp; Event Organizer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         FEATURED PROJECTS SECTION
+         ===================================================== -->
+    <section class="projects-section" id="projects" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              02 / SELECTED WORK
+            </p>
+            <h2 class="section-title" id="projectsHeading">Featured <em>Projects</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Systems shipped across biomedical ML, explainable disaster intelligence, zero-trust security, multi-agent AI, and workflow automation.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-filter="all">
+            All <span class="tab-count">7</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ai">
+            AI &amp; Agents <span class="tab-count">4</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="fullstack">
+            Full-Stack &amp; Security <span class="tab-count">2</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="hardware">
+            Hardware &amp; ML <span class="tab-count">1</span>
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="automation">
+            Automation <span class="tab-count">1</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1. FEATURED: NeuroGrip -->
+          <article
+            class="project-card project-featured reveal"
+            data-categories="hardware"
+            data-project-id="neurogrip"
+          >
+            <div class="pf-visual" aria-hidden="true">
+              <div class="pf-visual-header">
+                <span class="live-chip"><span class="pulse-dot"></span> DUAL BLE 5.0</span>
+                <span class="mono-tag">XIAO nRF52840 • ESP32</span>
+              </div>
+              <canvas id="neuroCanvas" width="520" height="170"></canvas>
+              <div class="pf-metric-strip">
+                <div><strong>75.6%</strong><span>Accuracy</span></div>
+                <div><strong>0.769</strong><span>ROC-AUC</span></div>
+                <div><strong>86.9%</strong><span>Recall</span></div>
+                <div><strong>83.0%</strong><span>F1-Score</span></div>
+              </div>
+              <div class="pf-threshold">
+                <span>123 held-out samples • 30 biomechanical features</span>
+                <span class="mono-highlight">Threshold 0.335</span>
+              </div>
+            </div>
+
+            <div class="pf-body">
+              <div class="card-badges">
+                <span class="badge badge-gold">★ Featured</span>
+                <span class="badge badge-cyan">Hardware &amp; ML</span>
+              </div>
+              <h3 class="project-title">NeuroGrip — AI Smart Pen &amp; Neuromotor Companion</h3>
+              <p class="project-desc">
+                Non-invasive digital biomarker &amp; fine-motor rehabilitation ecosystem for Parkinson's Disease, Essential Tremor, and Dysgraphia. Combines a custom Smart Pen (XIAO nRF52840 Sense Plus, FSR 402, MPU6050 IMU), an ESP32 Capacitive Touch Pad, and a React Native (Expo) companion app over dual BLE 5.0.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Ensemble of XGBoost, LightGBM, Random Forest &amp; Extra Trees on 30 engineered features.</li>
+                <li>Sub-ms live canvas mirroring, pressure heatmaps, 30s calibration &amp; therapist deck.</li>
+                <li>Gamified rehab exercises: Zen Koi Pond, Dual Sync Forge &amp; Sky Glider.</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>React Native 0.85</span>
+                <span>Expo v56</span>
+                <span>TypeScript</span>
+                <span>Zustand</span>
+                <span>BLE 5.0</span>
+                <span>XGBoost</span>
+                <span>LightGBM</span>
+                <span>KiCad</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-project="neurogrip">
+                  Case Study &rarr;
+                </button>
+                <a href="https://lnkd.in/dzEwDgvN" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" title="Hugging Face Model">
+                  HF Model ↗
+                </a>
+                <a href="https://lnkd.in/dUVzB4x8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" title="Dataset">
+                  Dataset ↗
+                </a>
+                <a href="https://lnkd.in/dbbaJK4W" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" title="GitHub Repository">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Cyclone X -->
+          <article
+            class="project-card reveal"
+            data-categories="ai fullstack"
+            data-project-id="cyclone-x"
+          >
+            <div class="card-visual vis-cyclone" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">MISSION CONTROL</span>
+                <span class="status-pill gold">8 LAYERS</span>
+              </div>
+              <div class="cyclone-layout">
+                <canvas id="radarCanvas" width="140" height="140"></canvas>
+                <div class="hazard-bars">
+                  <div class="hb-row"><span>Wind</span><div class="hb-track"><i style="width: 82%"></i></div><b>30%</b></div>
+                  <div class="hb-row"><span>Surge</span><div class="hb-track"><i style="width: 82%"></i></div><b>30%</b></div>
+                  <div class="hb-row"><span>Precip</span><div class="hb-track"><i style="width: 68%"></i></div><b>25%</b></div>
+                  <div class="hb-row"><span>Expose</span><div class="hb-track"><i style="width: 45%"></i></div><b>15%</b></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-cyan">AI &amp; Agents</span>
+                <span class="badge badge-neutral">Full-Stack &amp; Security</span>
+              </div>
+              <h3 class="project-title">Cyclone X — AI-Powered Disaster Intelligence</h3>
+              <p class="project-desc">
+                Enterprise-grade tactical platform with a deterministic Explainable Vulnerability Engine, 6-stage impact cascade modeling, Leaflet geospatial map with 8 hazard layers, What-If Simulator, Gemini 1.5 Flash command center, and printable PDF reports.
+              </p>
+              <div class="tech-tags">
+                <span>React 18</span>
+                <span>Vite</span>
+                <span>Leaflet 1.9</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>Gemini 1.5 Flash</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="cyclone-x">
+                  Explore Details &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Vaultoo -->
+          <article
+            class="project-card reveal"
+            data-categories="fullstack"
+            data-project-id="vaultoo"
+          >
+            <div class="card-visual vis-vaultoo" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">ZERO-TRUST VAULT</span>
+                <span class="status-pill cyan">AES-256</span>
+              </div>
+              <div class="vault-ui">
+                <div class="vault-shield">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div class="vault-meta">
+                  <div class="vm-line"><span>Password Exposure</span><b class="ok">ZERO</b></div>
+                  <div class="vm-line"><span>Sentinel Risk Engine</span><b class="ok">ACTIVE</b></div>
+                  <div class="vm-line"><span>OTP Kill Switch</span><b class="gold-txt">ARMED</b></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-cyan">Full-Stack &amp; Security</span>
+              </div>
+              <h3 class="project-title">Vaultoo — Zero-Trust Access Orchestration</h3>
+              <p class="project-desc">
+                Share account access without ever exposing passwords — powered by AES-256 vaults, OTP-verified time-limited sessions, live screen monitoring, a session kill switch, Sentinel Risk Engine, and the Selectra Flask AI interview companion.
+              </p>
+              <div class="tech-tags">
+                <span>Next.js 14</span>
+                <span>TypeScript</span>
+                <span>Prisma</span>
+                <span>PostgreSQL</span>
+                <span>CryptoJS</span>
+                <span>Flask</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="vaultoo">
+                  Explore Details &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. O(1)ptimizer -->
+          <article
+            class="project-card reveal"
+            data-categories="ai"
+            data-project-id="o1ptimizer"
+          >
+            <div class="card-visual vis-optimizer" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">C++ COMPLEXITY</span>
+                <span class="status-pill cyan">4-AGENT CREW</span>
+              </div>
+              <svg class="opt-chart" viewBox="0 0 280 96" fill="none">
+                <line x1="18" y1="82" x2="262" y2="82" stroke="currentColor" opacity="0.2"/>
+                <line x1="18" y1="12" x2="18" y2="82" stroke="currentColor" opacity="0.2"/>
+                <!-- O(n^2) -->
+                <path d="M18 80 Q130 76, 250 14" stroke="#E5B95C" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <!-- O(n log n) -->
+                <path d="M18 80 Q120 68, 258 46" stroke="#00F0FF" stroke-width="2.5" stroke-linecap="round"/>
+                <text x="195" y="24" fill="#E5B95C" font-family="JetBrains Mono, monospace" font-size="10">O(n²)</text>
+                <text x="195" y="64" fill="#00F0FF" font-family="JetBrains Mono, monospace" font-size="10">O(n log n)</text>
+              </svg>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-cyan">AI &amp; Agents</span>
+                <span class="badge badge-gold">Live</span>
+              </div>
+              <h3 class="project-title">O(1)ptimizer — AI C++ Complexity Reducer</h3>
+              <p class="project-desc">
+                Paste brute-force C++, upload a <code>.cpp</code> file, or snap a photo of handwritten code (Gemini vision OCR) for an optimized rewrite, Big-O chart, speed-up estimate, and opt-in 4-agent CrewAI pipeline with live <code>g++</code> verification.
+              </p>
+              <div class="tech-tags">
+                <span>Next.js 16</span>
+                <span>Monaco</span>
+                <span>Recharts</span>
+                <span>FastAPI</span>
+                <span>Gemini</span>
+                <span>CrewAI</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="o1ptimizer">
+                  Details &rarr;
+                </button>
+                <a href="https://o1ptimizer.netlify.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. LedgerMind -->
+          <article
+            class="project-card reveal"
+            data-categories="ai"
+            data-project-id="ledgermind"
+          >
+            <div class="card-visual vis-ledger" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">HINDSIGHT MEMORY</span>
+                <span class="status-pill gold">AP AGENT</span>
+              </div>
+              <div class="ledger-decisions">
+                <div class="ld-pill ld-approve">
+                  <span>✓</span> APPROVE WITH CONDITIONS
+                </div>
+                <div class="ld-pill ld-audit">
+                  <span>!</span> AUDIT VERIFICATION REQUIRED
+                </div>
+              </div>
+              <div class="ledger-caption">Precedent-grounded — zero fabricated history</div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-cyan">AI &amp; Agents</span>
+              </div>
+              <h3 class="project-title">LedgerMind — AI Accounts Payable Specialist</h3>
+              <p class="project-desc">
+                Solves institutional memory loss in AP departments using Hindsight Cloud to retrieve real past human resolution precedents for invoice discrepancies — continuously learning from every verified decision.
+              </p>
+              <div class="tech-tags">
+                <span>CrewAI</span>
+                <span>Google Gemini</span>
+                <span>Hindsight Cloud</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="ledgermind">
+                  Explore Details &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. TruthLens -->
+          <article
+            class="project-card reveal"
+            data-categories="ai"
+            data-project-id="truthlens"
+          >
+            <div class="card-visual vis-truthlens" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">UNESCO 2026</span>
+                <span class="status-pill cyan">MIL TOOL</span>
+              </div>
+              <div class="truth-signals">
+                <span class="ts-tag warn">Missing Sources</span>
+                <span class="ts-tag warn">Sensational Tone</span>
+                <span class="ts-tag ok">Verify First</span>
+                <span class="ts-tag">Emotional Cue</span>
+              </div>
+              <div class="truth-meter">
+                <span style="width: 68%"></span>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-cyan">AI &amp; Agents</span>
+              </div>
+              <h3 class="project-title">TruthLens — Media &amp; Information Literacy AI</h3>
+              <p class="project-desc">
+                Built for the UNESCO Youth Hackathon 2026 ("Play Your Part: Youth Designing the Future of Media and Information Literacy"). Flags missing sources, sensational framing, emotional manipulation, and unverified claims before sharing.
+              </p>
+              <div class="tech-tags">
+                <span>AI / NLP</span>
+                <span>Web</span>
+                <span>Media Literacy</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="truthlens">
+                  Explore Details &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Automated Club Feedback Pipeline -->
+          <article
+            class="project-card reveal"
+            data-categories="automation"
+            data-project-id="feedback-pipeline"
+          >
+            <div class="card-visual vis-automation" aria-hidden="true">
+              <div class="vis-top-bar">
+                <span class="mono-tag">NO-CODE WORKFLOW</span>
+                <span class="status-pill gold">AUTOMATED</span>
+              </div>
+              <div class="flow-nodes">
+                <div class="fn-node">Forms / Sheets</div>
+                <span class="fn-arrow">&rarr;</span>
+                <div class="fn-node accent">Make.com</div>
+                <span class="fn-arrow">&rarr;</span>
+                <div class="fn-node cyan">Gemini</div>
+                <span class="fn-arrow">&rarr;</span>
+                <div class="fn-node">Doc Brief</div>
+              </div>
+              <div class="ledger-caption">Filters empty &amp; gibberish entries automatically</div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-badges">
+                <span class="badge badge-gold">Automation</span>
+              </div>
+              <h3 class="project-title">Automated College Club Feedback Pipeline</h3>
+              <p class="project-desc">
+                No-code pipeline turning unstructured qualitative event feedback from Google Forms/Sheets into clean, actionable Google Doc summaries using Make.com Text Aggregator and Google Gemini API.
+              </p>
+              <div class="tech-tags">
+                <span>Make.com</span>
+                <span>Google Gemini API</span>
+                <span>Google Workspace</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn btn-glass btn-sm" data-open-project="feedback-pipeline">
+                  Explore Details &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACHIEVEMENTS & COMMUNITY LEADERSHIP
+         ===================================================== -->
+    <section class="achievements-section" id="achievements" aria-labelledby="achievementsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              03 / RECOGNITION
+            </p>
+            <h2 class="section-title" id="achievementsHeading">Achievements &amp; <em>Leadership</em></h2>
+          </div>
+          <p class="section-subtitle">
+            From podium finishes at hardware and software hackathons to hosting technical conversations on campus.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="ach-card ach-highlight reveal">
+            <div class="ach-rank">1ST</div>
+            <div class="ach-body">
+              <span class="ach-tag gold">Winner • 2026</span>
+              <h3>Engineers Innovation Challenge 2026</h3>
+              <p>Team Watt's Up — hosted at NIAT.</p>
+            </div>
+          </div>
+
+          <div class="ach-card ach-highlight-cyan reveal">
+            <div class="ach-rank">3RD</div>
+            <div class="ach-body">
+              <span class="ach-tag cyan">2nd Runner-Up • 2026</span>
+              <h3>Makers Conclave 2026</h3>
+              <p>Hardware Hackathon at NIAT — physical prototyping under pressure.</p>
+            </div>
+          </div>
+
+          <div class="ach-card reveal">
+            <div class="ach-rank">3RD</div>
+            <div class="ach-body">
+              <span class="ach-tag">Podium Finish</span>
+              <h3>Osmania University (OU) Hackathon</h3>
+              <p>Awarded 3rd Place among competing engineering teams.</p>
+            </div>
+          </div>
+
+          <div class="ach-card reveal">
+            <div class="ach-rank">FIN</div>
+            <div class="ach-body">
+              <span class="ach-tag">Onsite Finalist</span>
+              <h3>Microsoft Forge Alumnus Hackathon</h3>
+              <p>Selected finalist — competed onsite at the Microsoft office.</p>
+            </div>
+          </div>
+
+          <div class="ach-card reveal">
+            <div class="ach-rank">UN</div>
+            <div class="ach-body">
+              <span class="ach-tag">Global Initiative • 2026</span>
+              <h3>UNESCO Youth Hackathon 2026</h3>
+              <p>Built TruthLens for media &amp; information literacy — 4 team certificates awarded.</p>
+            </div>
+          </div>
+
+          <div class="ach-card reveal">
+            <div class="ach-rank">DEL</div>
+            <div class="ach-body">
+              <span class="ach-tag">Selected Delegate • 2026</span>
+              <h3>NIAT Success Meet 2026</h3>
+              <p>Invited delegate in recognition of the Makers Conclave hardware win.</p>
+            </div>
+          </div>
+
+          <div class="ach-card ach-wide reveal">
+            <div class="ach-rank ach-rank-mic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" x2="12" y1="19" y2="22"></line>
+              </svg>
+            </div>
+            <div class="ach-body">
+              <span class="ach-tag cyan">Community &amp; Media</span>
+              <h3>Campus Community &amp; Podcast Host</h3>
+              <p>Host of technical podcasts featuring competitive programmers like Mayank Parasha, and organizer of campus cultural events bringing students and builders together.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SKILLS & TECH STACK
+         ===================================================== -->
+    <section class="skills-section" id="skills" aria-labelledby="skillsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              04 / TOOLKIT
+            </p>
+            <h2 class="section-title" id="skillsHeading">Skills &amp; <em>Tech Stack</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Full-spectrum engineering toolkit from C++ and PCB design to multi-agent AI pipelines.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">01</span>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span>C++</span>
+              <span>Python</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">02</span>
+              <h3>Frontend &amp; Mobile</h3>
+            </div>
+            <div class="skill-pills">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>React Native / Expo</span>
+              <span>Tailwind CSS</span>
+              <span>Figma</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">03</span>
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>FastAPI</span>
+              <span>Flask</span>
+              <span>PostgreSQL</span>
+              <span>Prisma</span>
+              <span>SQLite</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">04</span>
+              <h3>AI &amp; Automation</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Google Gemini API</span>
+              <span>CrewAI</span>
+              <span>XGBoost</span>
+              <span>LightGBM</span>
+              <span>Make.com</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">05</span>
+              <h3>Hardware &amp; Embedded</h3>
+            </div>
+            <div class="skill-pills">
+              <span>ESP32</span>
+              <span>XIAO nRF52840</span>
+              <span>KiCad PCB Design</span>
+              <span>Autodesk Fusion</span>
+              <span>BLE 5.0</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-idx">06</span>
+              <h3>Leadership</h3>
+            </div>
+            <div class="skill-pills">
+              <span>Technical Hosting</span>
+              <span>Event Organization</span>
+              <span>Competitive Programming</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER / CONTACT SECTION
+       ===================================================== -->
+  <footer class="contact-section" id="contact" aria-labelledby="contactHeading">
+    <div class="container">
+      <div class="contact-card reveal">
+        <p class="section-eyebrow center">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          LET'S BUILD TOGETHER
+        </p>
+        <h2 class="contact-headline" id="contactHeading">
+          Building something <em>ambitious?</em><br />Let's connect.
+        </h2>
+        <p class="contact-sub">
+          Open to technical collaborations, hackathon teams, research projects, podcast conversations, and campus tech leadership.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:spurthireddy280@gmail.com" class="btn btn-primary btn-lg">
+            spurthireddy280@gmail.com
+          </a>
+          <button type="button" class="btn btn-glass btn-lg" id="copyEmailBtn" aria-label="Copy email address">
+            Copy Email
+          </button>
+        </div>
+
+        <div class="social-row">
+          <a href="https://github.com/spurthireddy280" target="_blank" rel="noopener noreferrer">
+            github.com/spurthireddy280 ↗
+          </a>
+          <span class="sep">•</span>
+          <a href="https://www.linkedin.com/in/spurthi-challa-91911436a/" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/spurthi-challa-91911436a ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Challa Spurthi &bull; Hyderabad, India</span>
+        <a href="#top" class="back-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       PROJECT DETAIL MODAL
+       ===================================================== -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+        &times;
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
